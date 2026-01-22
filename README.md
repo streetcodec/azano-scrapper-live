@@ -203,4 +203,3 @@ npm run sync
 - Verify `SUPABASE_SERVICE_ROLE_KEY` has write permissions
 - Check Supabase project is active and accessible
 
-# azano-scrapper-live
