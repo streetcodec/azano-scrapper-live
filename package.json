@@ -1,0 +1,20 @@
+{
+  "name": "scraper-live",
+  "version": "1.0.0",
+  "description": "Scheduled price sync scraper for deployment on Render",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "sync": "node sync-prices.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "apify-client": "^2.8.2",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "puppeteer": "^22.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
